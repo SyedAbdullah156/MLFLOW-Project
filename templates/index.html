@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Home - AI Investment Advisor{% endblock %}
+
+{% block content %}
+<div class="text-center text-white mb-5">
+    <h1 class="display-3 fw-bold mb-3">
+        <i class="fas fa-chart-line"></i> AI Investment Advisor
+    </h1>
+    <p class="lead fs-4">
+        Make smarter investment decisions with AI-powered ROI predictions
+    </p>
+</div>
+
+<!-- Investment Options Grid -->
+<div class="row g-4 mb-5">
+    <!-- Real Estate Card -->
+    <div class="col-md-4">
+        <div class="card feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <h3 class="mb-3">Real Estate</h3>
+            <p class="text-muted mb-4">
+                Predict property prices and calculate expected ROI based on location, size, and market trends.
+            </p>
+            <a href="/predict_real_estate" class="btn btn-primary w-100">
+                <i class="fas fa-calculator"></i> Predict Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Stocks Card (Coming Soon) -->
+    <div class="col-md-4">
+        <div class="card feature-card disabled-overlay">
+            <span class="coming-soon">Coming Soon</span>
+            <div class="feature-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
+            <h3 class="mb-3">Stock Market</h3>
+            <p class="text-muted mb-4">
+                Analyze stock trends and predict future returns using advanced time-series models.
+            </p>
+            <button class="btn btn-secondary w-100" disabled>
+                <i class="fas fa-lock"></i> Coming Soon
+            </button>
+        </div>
+    </div>
+
+    <!-- Gold Card (Coming Soon) -->
+    <div class="col-md-4">
+        <div class="card feature-card disabled-overlay">
+            <span class="coming-soon">Coming Soon</span>
+            <div class="feature-icon">
+                <i class="fas fa-coins"></i>
+            </div>
+            <h3 class="mb-3">Gold & Commodities</h3>
+            <p class="text-muted mb-4">
+                Predict commodity prices and identify defensive investment opportunities.
+            </p>
+            <button class="btn btn-secondary w-100" disabled>
+                <i class="fas fa-lock"></i> Coming Soon
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="row g-4">
+    <div class="col-md-3">
+        <div class="card text-center p-4">
+            <i class="fas fa-robot fa-3x text-primary mb-3"></i>
+            <h5>AI-Powered</h5>
+            <p class="text-muted small">Machine Learning models trained on real market data</p>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center p-4">
+            <i class="fas fa-clock fa-3x text-success mb-3"></i>
+            <h5>Real-Time</h5>
+            <p class="text-muted small">Instant predictions and ROI calculations</p>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center p-4">
+            <i class="fas fa-shield-alt fa-3x text-info mb-3"></i>
+            <h5>Data-Driven</h5>
+            <p class="text-muted small">Decisions backed by historical market analysis</p>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center p-4">
+            <i class="fas fa-chart-bar fa-3x text-warning mb-3"></i>
+            <h5>Compare</h5>
+            <p class="text-muted small">Compare ROI across multiple investment types</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

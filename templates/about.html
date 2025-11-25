@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block title %}About - AI Investment Advisor{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <!-- Header -->
+        <div class="text-center text-white mb-5">
+            <h2 class="display-5 fw-bold">
+                <i class="fas fa-info-circle"></i> About This Project
+            </h2>
+            <p class="lead">AI-Powered Multi-Asset Investment Recommendation System</p>
+        </div>
+
+        <!-- Project Overview -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-rocket"></i> Project Overview
+                </h4>
+            </div>
+            <div class="card-body">
+                <p class="lead">
+                    This is a comprehensive MLOps project that uses Machine Learning to predict ROI 
+                    across multiple investment asset classes: Real Estate, Stocks, and Gold.
+                </p>
+                <p>
+                    The system helps investors make data-driven decisions by analyzing historical 
+                    market data and predicting future returns using state-of-the-art ML algorithms.
+                </p>
+            </div>
+        </div>
+
+        <!-- Tech Stack -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-code"></i> Technology Stack
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <h6 class="fw-bold text-primary">
+                            <i class="fas fa-brain"></i> Machine Learning
+                        </h6>
+                        <ul class="small">
+                            <li>Python 3.x</li>
+                            <li>Scikit-Learn (Random Forest, Gradient Boosting)</li>
+                            <li>PyTorch/Keras (LSTM for time-series)</li>
+                            <li>Pandas & NumPy for data processing</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="fw-bold text-success">
+                            <i class="fas fa-server"></i> Backend & Deployment
+                        </h6>
+                        <ul class="small">
+                            <li>Flask Web Framework</li>
+                            <li>Jinja2 Templating</li>
+                            <li>RESTful API Design</li>
+                            <li>Joblib for Model Serialization</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="fw-bold text-info">
+                            <i class="fas fa-cloud"></i> MLOps & Infrastructure
+                        </h6>
+                        <ul class="small">
+                            <li>AWS SageMaker (Model Hosting)</li>
+                            <li>AWS Lambda (Serverless)</li>
+                            <li>MLflow (Experiment Tracking)</li>
+                            <li>DagsHub (Model Registry)</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="fw-bold text-warning">
+                            <i class="fas fa-palette"></i> Frontend
+                        </h6>
+                        <ul class="small">
+                            <li>HTML5 & CSS3</li>
+                            <li>Bootstrap 5</li>
+                            <li>JavaScript (Vanilla)</li>
+                            <li>Font Awesome Icons</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ML Models -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-cogs"></i> Machine Learning Models
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Asset Type</th>
+                                <th>ML Algorithm</th>
+                                <th>Task Type</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="fas fa-home text-primary"></i> Real Estate</td>
+                                <td>Random Forest / Gradient Boosting</td>
+                                <td>Regression</td>
+                                <td><span class="badge bg-success">Complete</span></td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-chart-line text-success"></i> Stocks</td>
+                                <td>LSTM / XGBoost</td>
+                                <td>Time-Series Forecasting</td>
+                                <td><span class="badge bg-warning">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td><i class="fas fa-coins text-warning"></i> Gold</td>
+                                <td>ARIMA / Prophet</td>
+                                <td>Time-Series Forecasting</td>
+                                <td><span class="badge bg-secondary">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-star"></i> Key Features
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                            <div>
+                                <strong>Real-Time Predictions</strong>
+                                <p class="small text-muted mb-0">Instant price predictions and ROI calculations</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                            <div>
+                                <strong>Multi-Asset Support</strong>
+                                <p class="small text-muted mb-0">Real Estate, Stocks, and Gold predictions</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                            <div>
+                                <strong>ROI Comparison</strong>
+                                <p class="small text-muted mb-0">Compare returns across investment types</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check-circle text-success me-2 mt-1"></i>
+                            <div>
+                                <strong>Smart Recommendations</strong>
+                                <p class="small text-muted mb-0">AI-powered investment suggestions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ROI Formula -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-calculator"></i> How ROI is Calculated
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="bg-light p-4 rounded text-center mb-3">
+                    <code class="fs-5">ROI (%) = ((Predicted Price - Current Price) / Current Price) × 100</code>
+                </div>
+                <p class="small text-muted mb-0">
+                    <strong>Example:</strong> If you buy a property at $250,000 and the model predicts 
+                    it will be worth $280,000, your expected ROI is 12%.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact & GitHub -->
+        <div class="card mb-4">
+            <div class="card-body text-center">
+                <h5 class="mb-3">
+                    <i class="fas fa-code-branch"></i> Open Source Project
+                </h5>
+                <p class="text-muted">
+                    This project is part of an MLOps portfolio demonstrating end-to-end 
+                    machine learning deployment on AWS.
+                </p>
+                <div class="mt-3">
+                    <button class="btn btn-dark me-2">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-book"></i> Documentation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

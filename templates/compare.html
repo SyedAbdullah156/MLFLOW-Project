@@ -1,0 +1,185 @@
+{% extends "base.html" %}
+
+{% block title %}Compare Investments - AI Investment Advisor{% endblock %}
+
+{% block content %}
+<div class="text-center text-white mb-5">
+    <h2 class="display-5 fw-bold">
+        <i class="fas fa-balance-scale"></i> Investment Comparison
+    </h2>
+    <p class="lead">Compare ROI across Real Estate, Stocks, and Gold</p>
+</div>
+
+<div class="row">
+    <div class="col-lg-10 mx-auto">
+        <!-- Comparison Grid -->
+        <div class="row g-4 mb-5">
+            <!-- Real Estate Card -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">
+                            <i class="fas fa-home"></i> Real Estate
+                        </h4>
+                    </div>
+                    <div class="card-body text-center">
+                        <div class="display-4 text-primary mb-3">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h5 class="text-success mb-3">✓ Available</h5>
+                        <p class="text-muted mb-4">
+                            Predict property prices and ROI based on location and market data.
+                        </p>
+                        <a href="/predict_real_estate" class="btn btn-primary w-100">
+                            <i class="fas fa-calculator"></i> Predict Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stocks Card (Coming Soon) -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-success text-white">
+                        <h4 class="mb-0">
+                            <i class="fas fa-chart-line"></i> Stocks
+                        </h4>
+                    </div>
+                    <div class="card-body text-center disabled-overlay">
+                        <span class="coming-soon">Coming Soon</span>
+                        <div class="display-4 text-secondary mb-3">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h5 class="text-muted mb-3">⏳ In Development</h5>
+                        <p class="text-muted mb-4">
+                            LSTM time-series model for stock price prediction and trend analysis.
+                        </p>
+                        <button class="btn btn-secondary w-100" disabled>
+                            <i class="fas fa-lock"></i> Coming Soon
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gold Card (Coming Soon) -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-warning text-white">
+                        <h4 class="mb-0">
+                            <i class="fas fa-coins"></i> Gold
+                        </h4>
+                    </div>
+                    <div class="card-body text-center disabled-overlay">
+                        <span class="coming-soon">Coming Soon</span>
+                        <div class="display-4 text-secondary mb-3">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h5 class="text-muted mb-3">⏳ In Development</h5>
+                        <p class="text-muted mb-4">
+                            Commodity price forecasting for defensive investment strategies.
+                        </p>
+                        <button class="btn btn-secondary w-100" disabled>
+                            <i class="fas fa-lock"></i> Coming Soon
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ROI Comparison Table (Future Implementation) -->
+        <div class="card">
+            <div class="card-header">
+                <h4 class="mb-0">
+                    <i class="fas fa-table"></i> ROI Comparison Dashboard
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="text-center py-5">
+                    <i class="fas fa-chart-bar fa-5x text-muted mb-4"></i>
+                    <h4 class="text-muted">Comparison Dashboard Coming Soon</h4>
+                    <p class="text-muted">
+                        Once all models are trained, you'll be able to compare ROI across all investment types in one place.
+                    </p>
+                    <div class="row mt-4">
+                        <div class="col-md-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="text-muted">Future Features:</h6>
+                                    <ul class="text-start small text-muted">
+                                        <li>Side-by-side ROI comparison</li>
+                                        <li>Historical performance charts</li>
+                                        <li>Risk-adjusted returns</li>
+                                        <li>Portfolio optimization</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="text-muted">Smart Recommendations:</h6>
+                                    <ul class="text-start small text-muted">
+                                        <li>Best investment for your goals</li>
+                                        <li>Diversification suggestions</li>
+                                        <li>Market timing insights</li>
+                                        <li>Automated alerts</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6 class="text-muted">Advanced Analytics:</h6>
+                                    <ul class="text-start small text-muted">
+                                        <li>Correlation analysis</li>
+                                        <li>Volatility metrics</li>
+                                        <li>Sharpe ratio calculation</li>
+                                        <li>Monte Carlo simulations</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Tracker -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h5 class="mb-3">
+                    <i class="fas fa-tasks"></i> Project Progress
+                </h5>
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Real Estate Model</span>
+                        <span class="text-success fw-bold">✓ Complete</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-success" style="width: 100%"></div>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Stock Market Model</span>
+                        <span class="text-warning">⏳ In Progress</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-warning" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Gold/Commodity Model</span>
+                        <span class="text-secondary">⏳ Pending</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar bg-secondary" style="width: 0%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
